@@ -10,7 +10,7 @@ In this milestone, you'll plot various climate metrics for each month in a
 single plot by chronological month order.
 
 To learn more about the variables contained in the `power` and `precip` data sets, refer to the data dictionary
-[here](https://rstudio.github.io/academy-python-solar-power/assets/power_dictionary.html).
+[here](https://rstudio.github.io/academy-python-solar-power/milestones/assets/power_dictionary.html).
 
 # Milestone
 

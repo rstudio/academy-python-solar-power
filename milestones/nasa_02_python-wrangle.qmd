@@ -8,7 +8,7 @@ This week, you learned about several more pandas methods and attributes.
 These functions help you work with the columns in your data set.
 
 To learn more about the variables contained in the data set, refer to the data dictionary
-[here](https://rstudio.github.io/academy-python-solar-power/assets/power_dictionary.html).
+[here](https://rstudio.github.io/academy-python-solar-power/milestones/assets/power_dictionary.html).
 
 # Milestone
 

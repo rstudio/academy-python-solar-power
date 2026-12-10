@@ -10,7 +10,7 @@ You'll use these skills to add a column that matches month numbers (e.g., 1, 2, 
 their respective month names (e.g., January, February, March).
 
 To learn more about the variables contained in the data set, refer to the data dictionary
-[here](https://rstudio.github.io/academy-python-solar-power/assets/power_dictionary.html).
+[here](https://rstudio.github.io/academy-python-solar-power/milestones/assets/power_dictionary.html).
 
 # Milestone
 
